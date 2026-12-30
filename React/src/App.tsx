@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import './App.css';
-import 'devextreme/dist/css/dx.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 import 'devexpress-diagram/dist/dx-diagram.min.css';
 import Diagram, {
   Nodes,
